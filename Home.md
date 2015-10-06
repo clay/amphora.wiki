@@ -9,7 +9,7 @@ Any conversation that is deeper than editing components that already exist shoul
 
 [Components should make design easier.](https://medium.com/@joshpuckett/modern-design-tools-using-real-data-62d499e97482)
 
-Components live in the `components/` folder of your project, [or on npm](https://github.com/nymag?utf8=%E2%9C%93&query=clay-+only%3Apublic+)
+Components live in the `components/` folder of your project, [or on npm](https://github.com/nymag?utf8=%E2%9C%93&query=clay-+only%3Apublic+).
 
 Components can be _layout-level_ or _page-level_.  
 
