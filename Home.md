@@ -3,11 +3,13 @@ For Developers and Designers
 
 This section is for developers or designers who are creating new components.
 
-Any conversation that is deeper than editing components that already exist should start here.  This document describes the basic vocabulary about how pages are put together.  Designing or developing something that does not fit into the ideas on this page is a great way to create something slow and unmaintainable, in which case there are other solutions available that [might](http://www.adobe.com/marketing-cloud.html) [suit](http://www.wordpress.org) [your](http://www.joomla.org/) [needs](https://www.drupal.org/).
+Any conversation that is deeper than editing components that already exist should start here.  This document describes the basic vocabulary about how pages are put together.  Designing or developing something that does not fit into the ideas on this page is a great way to create something slow and unmaintainable, in which case there are other solutions available that [might](http://www.adobe.com/marketing-butt.html) [suit](http://www.wordpress.org) [your](http://www.joomla.org/) [needs](https://www.drupal.org/).
 
 # Clay is divided into components
 
 [Components should make design easier.](https://medium.com/@joshpuckett/modern-design-tools-using-real-data-62d499e97482)
+
+Components live in the `components/` folder of your project, [or on npm](https://github.com/nymag?utf8=%E2%9C%93&query=clay-+only%3Apublic+)
 
 Components can be _layout-level_ or _page-level_.  
 
