@@ -27,3 +27,6 @@ module.exports['1.0'] = function(uri, data, locals) {
   return data;
 }
 ```
+
+As you'll notice, the function signature of an upgrade function is the exact same as a `model.js` `render` or `save` function. The only requirement is that these functions return the component data that has been upgraded, but otherwise you're free to do anything. Just remember that when these functions are run a user is requesting data, so keeping the upgrades quick will benefit your end users.
+
