@@ -6,7 +6,11 @@ One of the major hurdle with the Clay component architecture is iteration. It's 
 
 Rather than writing scripts to run again your Clay instance to modify old data, what if components could control their own data versioning and be upgraded on the fly? This is where data versioning comes in. By assigning a version number in your component's `schema.yml`and providing a module which declares upgrade logic, Amphora can dynamically upgrade components as you request your data.
 
+## Implementation
 
+For the complete discussion of data versioning please refer to the [original issue](https://github.com/nymag/amphora/issues/398) for the feature. In the following sections we'll cover requirements and implementation details of the feature.
 
-
-TODO: Regarding #398
+### Requirements
+- Either a `model.js` or no server-side logic for the component
+- A `_version` value in your component's schema with **major and minor** version (i.e. `_version: 1.0`)
+- An `upgrade.js` file which exports functions that correspond with `_version` numbers
