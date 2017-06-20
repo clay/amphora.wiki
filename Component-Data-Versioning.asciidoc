@@ -14,3 +14,16 @@ For the complete discussion of data versioning please refer to the [original iss
 - Either a `model.js` or no server-side logic for the component
 - A `_version` value in your component's schema with **major and minor** version (i.e. `_version: 1.0`)
 - An `upgrade.js` file which exports functions that correspond with `_version` numbers
+
+
+Example of an `upgrade.js` file:
+```javascript
+'use strict';
+
+module.exports['1.0'] = function(uri, data, locals) {
+
+// Some logic to modify the return object. Must return component data
+
+return data;
+}
+```
